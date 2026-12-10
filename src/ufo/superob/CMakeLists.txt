@@ -10,6 +10,8 @@ set ( superob_files
       SuperObMeanO.h
       SuperObMeanOmB.cc
       SuperObMeanOmB.h
+      SuperObMeanOmBSpread.cc
+      SuperObMeanOmBSpread.h
       SuperObRadar.cc
       SuperObRadar.h
       SuperObRadarTemplate.cc
